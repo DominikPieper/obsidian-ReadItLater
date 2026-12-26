@@ -128,9 +128,26 @@ You can use template variables in `Inbox dir` and `Assets dir` settings to bette
 
 ## Content Types
 
-Structure of note content is determined by URL. Currenty plugin supports saving content of websites and embedding content from multiple services. Each content type has title and note template with replacable variables, which can be edited in plugin settings.
+Copy a single URL and run **ReadItLater: Create from clipboard**. For example, to save a post from X (Twitter), copy the link to the post. Copying just the words of the post creates a text snippet.
 
-Available content types are ordered by URL detection priority.
+The examples below show the formats ReadItLater checks, in detection order. Replace the sample URLs with your own links. You can customize the title and note templates for each content type in the plugin settings.
+
+| Content type | Example clipboard content |
+| --- | --- |
+| YouTube video | `https://www.youtube.com/watch?v=AbC123xyZ09` |
+| YouTube channel | `https://www.youtube.com/@example` |
+| Vimeo | `https://vimeo.com/12345678` |
+| Bilibili | `https://www.bilibili.com/video/BV1example12` |
+| X (Twitter) | `https://x.com/example/status/1234567890` |
+| Stack Exchange | `https://stackoverflow.com/questions/12345/example` |
+| TikTok | `https://www.tiktok.com/@example/video/1234567890` |
+| GitHub repository | `https://github.com/owner/repo` |
+| Wikipedia | `https://en.wikipedia.org/wiki/Example` |
+| Bluesky | `https://bsky.app/profile/example.bsky.social/post/3example` |
+| Pinterest | `https://www.pinterest.com/pin/12345678/` |
+| Mastodon | `https://mastodon.social/@example/123456789` |
+| Website article | `https://example.org/article` |
+| Text snippet | `Remember to check the draft.` |
 
 ### Website Article
 
